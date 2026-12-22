@@ -5,11 +5,38 @@ Khi viết thân hàm test, xoá dòng assert False đi kèm.
 from hang_doi import LinkedQueue
 
 
+
+from hang_doi import LinkedQueue
+
+
 def test_roi_khach_tiem_cuoi_hang():
-    # HOAN_THIEN
-    assert False, "Chưa viết test"
+    q = LinkedQueue()
+
+    q.enqueue("VX-111")
+    q.enqueue("VX-222")
+    q.enqueue("VX-333")
+
+    assert q.roi_hang("VX-333") is True
+    assert q.to_list() == ["VX-111", "VX-222"]
+    assert q.size() == 2
+
+    q.enqueue("VX-444")
+
+    assert q.to_list() == ["VX-111", "VX-222", "VX-444"]
 
 
 def test_roi_khach_tiem_dau_hang():
-    # HOAN_THIEN
-    assert False, "Chưa viết test"
+    q = LinkedQueue()
+
+    q.enqueue("VX-111")
+    q.enqueue("VX-222")
+
+    assert q.roi_hang("VX-111") is True
+    assert q.to_list() == ["VX-222"]
+    assert q.size() == 1
+
+    assert q.dequeue() == "VX-222"
+    assert q.head is None
+    assert q.tail is None
+    assert q.size() == 0
+

@@ -3,7 +3,7 @@
 - **Mã đề:** 09
 - **Họ tên: Vũ Hàn Thiên Đức
 - **Lớp: CNTT3**
-- **Link repository:https://github.com/vduc9262-prog/HN-K25-CNTT3_CSDL-GT-H01.git
+- **Link repository:**
 - **Hệ điều hành (Windows/macOS): Window**
 - **Phiên bản Python (gõ `python --version`): 3.15.2**
 
